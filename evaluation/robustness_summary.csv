@@ -1,0 +1,4 @@
+group,confidence,local_reliability,evidence_strength,familiarity,shift_penalty,medium_usage_percent
+Original,0.5019,0.8307,0.31920000000000004,0.3221,0.2406,60.0
+Paraphrase,0.49779999999999996,0.7923,0.32930000000000004,0.3351,0.2178,60.0
+Shift Probe,0.5938,0.8321999999999999,0.4043,0.4091,0.0999,60.0

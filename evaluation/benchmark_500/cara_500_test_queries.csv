@@ -1,0 +1,501 @@
+query,expected_route,category,label_status
+Calculate 10 + 2.,SMALL,basic,provisional
+Calculate 13 - 3.,SMALL,basic,provisional
+Calculate 16 * 4.,SMALL,basic,provisional
+What is 19 divided by 5?,SMALL,basic,provisional
+Convert 22 kilometers into meters. Use example number 5.,SMALL,basic,provisional
+Write a Python function that returns the square of a number. Use example number 6.,SMALL,basic,provisional
+Explain what a Python variable is with a simple example. Use example number 7.,SMALL,basic,provisional
+Write a Python loop that prints numbers from one to ten. Use example number 8.,SMALL,basic,provisional
+Convert a string to uppercase in Python. Use example number 9.,SMALL,basic,provisional
+Explain the difference between a list and a tuple in Python. Use example number 10.,SMALL,basic,provisional
+Calculate 40 + 3.,SMALL,basic,provisional
+Calculate 43 - 4.,SMALL,basic,provisional
+Calculate 46 * 5.,SMALL,basic,provisional
+What is 49 divided by 6?,SMALL,basic,provisional
+Convert 52 kilometers into meters. Use example number 15.,SMALL,basic,provisional
+Write a Python function that returns the square of a number. Use example number 16.,SMALL,basic,provisional
+Explain what a Python variable is with a simple example. Use example number 17.,SMALL,basic,provisional
+Write a Python loop that prints numbers from one to ten. Use example number 18.,SMALL,basic,provisional
+Convert a string to uppercase in Python. Use example number 19.,SMALL,basic,provisional
+Explain the difference between a list and a tuple in Python. Use example number 20.,SMALL,basic,provisional
+Calculate 70 + 4.,SMALL,basic,provisional
+Calculate 73 - 5.,SMALL,basic,provisional
+Calculate 76 * 6.,SMALL,basic,provisional
+What is 79 divided by 7?,SMALL,basic,provisional
+Convert 82 kilometers into meters. Use example number 25.,SMALL,basic,provisional
+Write a Python function that returns the square of a number. Use example number 26.,SMALL,basic,provisional
+Explain what a Python variable is with a simple example. Use example number 27.,SMALL,basic,provisional
+Write a Python loop that prints numbers from one to ten. Use example number 28.,SMALL,basic,provisional
+Convert a string to uppercase in Python. Use example number 29.,SMALL,basic,provisional
+Explain the difference between a list and a tuple in Python. Use example number 30.,SMALL,basic,provisional
+Calculate 100 + 5.,SMALL,basic,provisional
+Calculate 103 - 6.,SMALL,basic,provisional
+Calculate 106 * 7.,SMALL,basic,provisional
+What is 109 divided by 8?,SMALL,basic,provisional
+Convert 112 kilometers into meters. Use example number 35.,SMALL,basic,provisional
+Write a Python function that returns the square of a number. Use example number 36.,SMALL,basic,provisional
+Explain what a Python variable is with a simple example. Use example number 37.,SMALL,basic,provisional
+Write a Python loop that prints numbers from one to ten. Use example number 38.,SMALL,basic,provisional
+Convert a string to uppercase in Python. Use example number 39.,SMALL,basic,provisional
+Explain the difference between a list and a tuple in Python. Use example number 40.,SMALL,basic,provisional
+Calculate 130 + 6.,SMALL,basic,provisional
+Calculate 133 - 7.,SMALL,basic,provisional
+Calculate 136 * 8.,SMALL,basic,provisional
+What is 139 divided by 9?,SMALL,basic,provisional
+Convert 142 kilometers into meters. Use example number 45.,SMALL,basic,provisional
+Write a Python function that returns the square of a number. Use example number 46.,SMALL,basic,provisional
+Explain what a Python variable is with a simple example. Use example number 47.,SMALL,basic,provisional
+Write a Python loop that prints numbers from one to ten. Use example number 48.,SMALL,basic,provisional
+Convert a string to uppercase in Python. Use example number 49.,SMALL,basic,provisional
+Explain the difference between a list and a tuple in Python. Use example number 50.,SMALL,basic,provisional
+Calculate 160 + 7.,SMALL,basic,provisional
+Calculate 163 - 8.,SMALL,basic,provisional
+Calculate 166 * 9.,SMALL,basic,provisional
+What is 169 divided by 10?,SMALL,basic,provisional
+Convert 172 kilometers into meters. Use example number 55.,SMALL,basic,provisional
+Write a Python function that returns the square of a number. Use example number 56.,SMALL,basic,provisional
+Explain what a Python variable is with a simple example. Use example number 57.,SMALL,basic,provisional
+Write a Python loop that prints numbers from one to ten. Use example number 58.,SMALL,basic,provisional
+Convert a string to uppercase in Python. Use example number 59.,SMALL,basic,provisional
+Explain the difference between a list and a tuple in Python. Use example number 60.,SMALL,basic,provisional
+Calculate 190 + 8.,SMALL,basic,provisional
+Calculate 193 - 9.,SMALL,basic,provisional
+Calculate 196 * 10.,SMALL,basic,provisional
+What is 199 divided by 2?,SMALL,basic,provisional
+Convert 202 kilometers into meters. Use example number 65.,SMALL,basic,provisional
+Write a Python function that returns the square of a number. Use example number 66.,SMALL,basic,provisional
+Explain what a Python variable is with a simple example. Use example number 67.,SMALL,basic,provisional
+Write a Python loop that prints numbers from one to ten. Use example number 68.,SMALL,basic,provisional
+Convert a string to uppercase in Python. Use example number 69.,SMALL,basic,provisional
+Explain the difference between a list and a tuple in Python. Use example number 70.,SMALL,basic,provisional
+Calculate 220 + 9.,SMALL,basic,provisional
+Calculate 223 - 10.,SMALL,basic,provisional
+Calculate 226 * 2.,SMALL,basic,provisional
+What is 229 divided by 3?,SMALL,basic,provisional
+Convert 232 kilometers into meters. Use example number 75.,SMALL,basic,provisional
+Write a Python function that returns the square of a number. Use example number 76.,SMALL,basic,provisional
+Explain what a Python variable is with a simple example. Use example number 77.,SMALL,basic,provisional
+Write a Python loop that prints numbers from one to ten. Use example number 78.,SMALL,basic,provisional
+Convert a string to uppercase in Python. Use example number 79.,SMALL,basic,provisional
+Explain the difference between a list and a tuple in Python. Use example number 80.,SMALL,basic,provisional
+Calculate 250 + 10.,SMALL,basic,provisional
+Calculate 253 - 2.,SMALL,basic,provisional
+Calculate 256 * 3.,SMALL,basic,provisional
+What is 259 divided by 4?,SMALL,basic,provisional
+Convert 262 kilometers into meters. Use example number 85.,SMALL,basic,provisional
+Write a Python function that returns the square of a number. Use example number 86.,SMALL,basic,provisional
+Explain what a Python variable is with a simple example. Use example number 87.,SMALL,basic,provisional
+Write a Python loop that prints numbers from one to ten. Use example number 88.,SMALL,basic,provisional
+Convert a string to uppercase in Python. Use example number 89.,SMALL,basic,provisional
+Explain the difference between a list and a tuple in Python. Use example number 90.,SMALL,basic,provisional
+Calculate 280 + 2.,SMALL,basic,provisional
+Calculate 283 - 3.,SMALL,basic,provisional
+Calculate 286 * 4.,SMALL,basic,provisional
+What is 289 divided by 5?,SMALL,basic,provisional
+Convert 292 kilometers into meters. Use example number 95.,SMALL,basic,provisional
+Write a Python function that returns the square of a number. Use example number 96.,SMALL,basic,provisional
+Explain what a Python variable is with a simple example. Use example number 97.,SMALL,basic,provisional
+Write a Python loop that prints numbers from one to ten. Use example number 98.,SMALL,basic,provisional
+Convert a string to uppercase in Python. Use example number 99.,SMALL,basic,provisional
+Explain the difference between a list and a tuple in Python. Use example number 100.,SMALL,basic,provisional
+Calculate 310 + 3.,SMALL,basic,provisional
+Calculate 313 - 4.,SMALL,basic,provisional
+Calculate 316 * 5.,SMALL,basic,provisional
+What is 319 divided by 6?,SMALL,basic,provisional
+Convert 322 kilometers into meters. Use example number 105.,SMALL,basic,provisional
+Write a Python function that returns the square of a number. Use example number 106.,SMALL,basic,provisional
+Explain what a Python variable is with a simple example. Use example number 107.,SMALL,basic,provisional
+Write a Python loop that prints numbers from one to ten. Use example number 108.,SMALL,basic,provisional
+Convert a string to uppercase in Python. Use example number 109.,SMALL,basic,provisional
+Explain the difference between a list and a tuple in Python. Use example number 110.,SMALL,basic,provisional
+Calculate 340 + 4.,SMALL,basic,provisional
+Calculate 343 - 5.,SMALL,basic,provisional
+Calculate 346 * 6.,SMALL,basic,provisional
+What is 349 divided by 7?,SMALL,basic,provisional
+Convert 352 kilometers into meters. Use example number 115.,SMALL,basic,provisional
+Write a Python function that returns the square of a number. Use example number 116.,SMALL,basic,provisional
+Explain what a Python variable is with a simple example. Use example number 117.,SMALL,basic,provisional
+Write a Python loop that prints numbers from one to ten. Use example number 118.,SMALL,basic,provisional
+Convert a string to uppercase in Python. Use example number 119.,SMALL,basic,provisional
+Explain the difference between a list and a tuple in Python. Use example number 120.,SMALL,basic,provisional
+Calculate 370 + 5.,SMALL,basic,provisional
+Calculate 373 - 6.,SMALL,basic,provisional
+Calculate 376 * 7.,SMALL,basic,provisional
+What is 379 divided by 8?,SMALL,basic,provisional
+Convert 382 kilometers into meters. Use example number 125.,SMALL,basic,provisional
+Write a Python function that returns the square of a number. Use example number 126.,SMALL,basic,provisional
+Explain what a Python variable is with a simple example. Use example number 127.,SMALL,basic,provisional
+Write a Python loop that prints numbers from one to ten. Use example number 128.,SMALL,basic,provisional
+Convert a string to uppercase in Python. Use example number 129.,SMALL,basic,provisional
+Explain the difference between a list and a tuple in Python. Use example number 130.,SMALL,basic,provisional
+Calculate 400 + 6.,SMALL,basic,provisional
+Calculate 403 - 7.,SMALL,basic,provisional
+Calculate 406 * 8.,SMALL,basic,provisional
+What is 409 divided by 9?,SMALL,basic,provisional
+Convert 412 kilometers into meters. Use example number 135.,SMALL,basic,provisional
+Write a Python function that returns the square of a number. Use example number 136.,SMALL,basic,provisional
+Explain what a Python variable is with a simple example. Use example number 137.,SMALL,basic,provisional
+Write a Python loop that prints numbers from one to ten. Use example number 138.,SMALL,basic,provisional
+Convert a string to uppercase in Python. Use example number 139.,SMALL,basic,provisional
+Explain the difference between a list and a tuple in Python. Use example number 140.,SMALL,basic,provisional
+Calculate 430 + 7.,SMALL,basic,provisional
+Calculate 433 - 8.,SMALL,basic,provisional
+Calculate 436 * 9.,SMALL,basic,provisional
+What is 439 divided by 10?,SMALL,basic,provisional
+Convert 442 kilometers into meters. Use example number 145.,SMALL,basic,provisional
+Write a Python function that returns the square of a number. Use example number 146.,SMALL,basic,provisional
+Explain what a Python variable is with a simple example. Use example number 147.,SMALL,basic,provisional
+Write a Python loop that prints numbers from one to ten. Use example number 148.,SMALL,basic,provisional
+Convert a string to uppercase in Python. Use example number 149.,SMALL,basic,provisional
+Explain the difference between a list and a tuple in Python. Use example number 150.,SMALL,basic,provisional
+Calculate 460 + 8.,SMALL,basic,provisional
+Calculate 463 - 9.,SMALL,basic,provisional
+Calculate 466 * 10.,SMALL,basic,provisional
+What is 469 divided by 2?,SMALL,basic,provisional
+Convert 472 kilometers into meters. Use example number 155.,SMALL,basic,provisional
+Write a Python function that returns the square of a number. Use example number 156.,SMALL,basic,provisional
+Explain what a Python variable is with a simple example. Use example number 157.,SMALL,basic,provisional
+Write a Python loop that prints numbers from one to ten. Use example number 158.,SMALL,basic,provisional
+Convert a string to uppercase in Python. Use example number 159.,SMALL,basic,provisional
+Explain the difference between a list and a tuple in Python. Use example number 160.,SMALL,basic,provisional
+Calculate 490 + 9.,SMALL,basic,provisional
+Calculate 493 - 10.,SMALL,basic,provisional
+Calculate 496 * 2.,SMALL,basic,provisional
+What is 499 divided by 3?,SMALL,basic,provisional
+Convert 502 kilometers into meters. Use example number 165.,SMALL,basic,provisional
+Write a Python function that returns the square of a number. Use example number 166.,SMALL,basic,provisional
+Explain what a Python variable is with a simple example. Use example number 167.,SMALL,basic,provisional
+Write a Python loop that prints numbers from one to ten. Use example number 168.,SMALL,basic,provisional
+Convert a string to uppercase in Python. Use example number 169.,SMALL,basic,provisional
+Explain the difference between a list and a tuple in Python. Use example number 170.,SMALL,basic,provisional
+Calculate 520 + 10.,SMALL,basic,provisional
+Calculate 523 - 2.,SMALL,basic,provisional
+Calculate 526 * 3.,SMALL,basic,provisional
+What is 529 divided by 4?,SMALL,basic,provisional
+Convert 532 kilometers into meters. Use example number 175.,SMALL,basic,provisional
+Write a Python function that returns the square of a number. Use example number 176.,SMALL,basic,provisional
+Explain what a Python variable is with a simple example. Use example number 177.,SMALL,basic,provisional
+Write a Python loop that prints numbers from one to ten. Use example number 178.,SMALL,basic,provisional
+Convert a string to uppercase in Python. Use example number 179.,SMALL,basic,provisional
+Explain the difference between a list and a tuple in Python. Use example number 180.,SMALL,basic,provisional
+Calculate 550 + 2.,SMALL,basic,provisional
+Calculate 553 - 3.,SMALL,basic,provisional
+Calculate 556 * 4.,SMALL,basic,provisional
+What is 559 divided by 5?,SMALL,basic,provisional
+Convert 562 kilometers into meters. Use example number 185.,SMALL,basic,provisional
+Write a Python function that returns the square of a number. Use example number 186.,SMALL,basic,provisional
+Explain what a Python variable is with a simple example. Use example number 187.,SMALL,basic,provisional
+Write a Python loop that prints numbers from one to ten. Use example number 188.,SMALL,basic,provisional
+Convert a string to uppercase in Python. Use example number 189.,SMALL,basic,provisional
+Explain the difference between a list and a tuple in Python. Use example number 190.,SMALL,basic,provisional
+Calculate 580 + 3.,SMALL,basic,provisional
+Calculate 583 - 4.,SMALL,basic,provisional
+Calculate 586 * 5.,SMALL,basic,provisional
+What is 589 divided by 6?,SMALL,basic,provisional
+Convert 592 kilometers into meters. Use example number 195.,SMALL,basic,provisional
+Write a Python function that returns the square of a number. Use example number 196.,SMALL,basic,provisional
+Explain what a Python variable is with a simple example. Use example number 197.,SMALL,basic,provisional
+Write a Python loop that prints numbers from one to ten. Use example number 198.,SMALL,basic,provisional
+Convert a string to uppercase in Python. Use example number 199.,SMALL,basic,provisional
+Explain the difference between a list and a tuple in Python. Use example number 200.,SMALL,basic,provisional
+Calculate 610 + 4.,SMALL,basic,provisional
+Calculate 613 - 5.,SMALL,basic,provisional
+Calculate 616 * 6.,SMALL,basic,provisional
+What is 619 divided by 7?,SMALL,basic,provisional
+Convert 622 kilometers into meters. Use example number 205.,SMALL,basic,provisional
+Write a Python function that returns the square of a number. Use example number 206.,SMALL,basic,provisional
+Explain what a Python variable is with a simple example. Use example number 207.,SMALL,basic,provisional
+Write a Python loop that prints numbers from one to ten. Use example number 208.,SMALL,basic,provisional
+Convert a string to uppercase in Python. Use example number 209.,SMALL,basic,provisional
+Explain the difference between a list and a tuple in Python. Use example number 210.,SMALL,basic,provisional
+Calculate 640 + 5.,SMALL,basic,provisional
+Calculate 643 - 6.,SMALL,basic,provisional
+Calculate 646 * 7.,SMALL,basic,provisional
+What is 649 divided by 8?,SMALL,basic,provisional
+Convert 652 kilometers into meters. Use example number 215.,SMALL,basic,provisional
+Write a Python function that returns the square of a number. Use example number 216.,SMALL,basic,provisional
+Explain what a Python variable is with a simple example. Use example number 217.,SMALL,basic,provisional
+Write a Python loop that prints numbers from one to ten. Use example number 218.,SMALL,basic,provisional
+Convert a string to uppercase in Python. Use example number 219.,SMALL,basic,provisional
+Explain the difference between a list and a tuple in Python. Use example number 220.,SMALL,basic,provisional
+Calculate 670 + 6.,SMALL,basic,provisional
+Calculate 673 - 7.,SMALL,basic,provisional
+Calculate 676 * 8.,SMALL,basic,provisional
+What is 679 divided by 9?,SMALL,basic,provisional
+Convert 682 kilometers into meters. Use example number 225.,SMALL,basic,provisional
+Write a Python function that returns the square of a number. Use example number 226.,SMALL,basic,provisional
+Explain what a Python variable is with a simple example. Use example number 227.,SMALL,basic,provisional
+Write a Python loop that prints numbers from one to ten. Use example number 228.,SMALL,basic,provisional
+Convert a string to uppercase in Python. Use example number 229.,SMALL,basic,provisional
+Explain the difference between a list and a tuple in Python. Use example number 230.,SMALL,basic,provisional
+Calculate 700 + 7.,SMALL,basic,provisional
+Calculate 703 - 8.,SMALL,basic,provisional
+Calculate 706 * 9.,SMALL,basic,provisional
+What is 709 divided by 10?,SMALL,basic,provisional
+Convert 712 kilometers into meters. Use example number 235.,SMALL,basic,provisional
+Write a Python function that returns the square of a number. Use example number 236.,SMALL,basic,provisional
+Explain what a Python variable is with a simple example. Use example number 237.,SMALL,basic,provisional
+Write a Python loop that prints numbers from one to ten. Use example number 238.,SMALL,basic,provisional
+Convert a string to uppercase in Python. Use example number 239.,SMALL,basic,provisional
+Explain the difference between a list and a tuple in Python. Use example number 240.,SMALL,basic,provisional
+Calculate 730 + 8.,SMALL,basic,provisional
+Calculate 733 - 9.,SMALL,basic,provisional
+Calculate 736 * 10.,SMALL,basic,provisional
+What is 739 divided by 2?,SMALL,basic,provisional
+Convert 742 kilometers into meters. Use example number 245.,SMALL,basic,provisional
+Write a Python function that returns the square of a number. Use example number 246.,SMALL,basic,provisional
+Explain what a Python variable is with a simple example. Use example number 247.,SMALL,basic,provisional
+Write a Python loop that prints numbers from one to ten. Use example number 248.,SMALL,basic,provisional
+Convert a string to uppercase in Python. Use example number 249.,SMALL,basic,provisional
+Explain the difference between a list and a tuple in Python. Use example number 250.,SMALL,basic,provisional
+Design a scalable distributed system for database indexing. Scenario reference 1.,MEDIUM,advanced,provisional
+Explain the algorithmic complexity of distributed caching. Scenario reference 2.,MEDIUM,advanced,provisional
+Debug a complex Python program involving network congestion. Scenario reference 3.,MEDIUM,advanced,provisional
+Compare architectural approaches to concurrent processing. Scenario reference 4.,MEDIUM,advanced,provisional
+Analyze the tradeoffs involved in neural network training. Scenario reference 5.,MEDIUM,advanced,provisional
+Develop a fault-tolerant architecture for transformer attention. Scenario reference 6.,MEDIUM,advanced,provisional
+Explain the mathematical foundations of database sharding. Scenario reference 7.,MEDIUM,advanced,provisional
+Investigate performance bottlenecks in memory management. Scenario reference 8.,MEDIUM,advanced,provisional
+Design a secure system that handles compiler optimization. Scenario reference 9.,MEDIUM,advanced,provisional
+Propose a solution to a challenging problem involving graph traversal. Scenario reference 10.,MEDIUM,advanced,provisional
+Design a scalable distributed system for dynamic programming. Scenario reference 11.,MEDIUM,advanced,provisional
+Explain the algorithmic complexity of cloud infrastructure. Scenario reference 12.,MEDIUM,advanced,provisional
+Debug a complex Python program involving event streaming. Scenario reference 13.,MEDIUM,advanced,provisional
+Compare architectural approaches to data consistency. Scenario reference 14.,MEDIUM,advanced,provisional
+Analyze the tradeoffs involved in authentication. Scenario reference 15.,MEDIUM,advanced,provisional
+Develop a fault-tolerant architecture for load balancing. Scenario reference 16.,MEDIUM,advanced,provisional
+Explain the mathematical foundations of parallel computing. Scenario reference 17.,MEDIUM,advanced,provisional
+Investigate performance bottlenecks in fault recovery. Scenario reference 18.,MEDIUM,advanced,provisional
+Design a secure system that handles query optimization. Scenario reference 19.,MEDIUM,advanced,provisional
+Propose a solution to a challenging problem involving resource scheduling. Scenario reference 20.,MEDIUM,advanced,provisional
+Design a scalable distributed system for API rate limiting. Scenario reference 21.,MEDIUM,advanced,provisional
+Explain the algorithmic complexity of container orchestration. Scenario reference 22.,MEDIUM,advanced,provisional
+Debug a complex Python program involving model inference. Scenario reference 23.,MEDIUM,advanced,provisional
+Compare architectural approaches to distributed transactions. Scenario reference 24.,MEDIUM,advanced,provisional
+Analyze the tradeoffs involved in real-time analytics. Scenario reference 25.,MEDIUM,advanced,provisional
+Develop a fault-tolerant architecture for data pipelines. Scenario reference 26.,MEDIUM,advanced,provisional
+Explain the mathematical foundations of database indexing. Scenario reference 27.,MEDIUM,advanced,provisional
+Investigate performance bottlenecks in distributed caching. Scenario reference 28.,MEDIUM,advanced,provisional
+Design a secure system that handles network congestion. Scenario reference 29.,MEDIUM,advanced,provisional
+Propose a solution to a challenging problem involving concurrent processing. Scenario reference 30.,MEDIUM,advanced,provisional
+Design a scalable distributed system for neural network training. Scenario reference 31.,MEDIUM,advanced,provisional
+Explain the algorithmic complexity of transformer attention. Scenario reference 32.,MEDIUM,advanced,provisional
+Debug a complex Python program involving database sharding. Scenario reference 33.,MEDIUM,advanced,provisional
+Compare architectural approaches to memory management. Scenario reference 34.,MEDIUM,advanced,provisional
+Analyze the tradeoffs involved in compiler optimization. Scenario reference 35.,MEDIUM,advanced,provisional
+Develop a fault-tolerant architecture for graph traversal. Scenario reference 36.,MEDIUM,advanced,provisional
+Explain the mathematical foundations of dynamic programming. Scenario reference 37.,MEDIUM,advanced,provisional
+Investigate performance bottlenecks in cloud infrastructure. Scenario reference 38.,MEDIUM,advanced,provisional
+Design a secure system that handles event streaming. Scenario reference 39.,MEDIUM,advanced,provisional
+Propose a solution to a challenging problem involving data consistency. Scenario reference 40.,MEDIUM,advanced,provisional
+Design a scalable distributed system for authentication. Scenario reference 41.,MEDIUM,advanced,provisional
+Explain the algorithmic complexity of load balancing. Scenario reference 42.,MEDIUM,advanced,provisional
+Debug a complex Python program involving parallel computing. Scenario reference 43.,MEDIUM,advanced,provisional
+Compare architectural approaches to fault recovery. Scenario reference 44.,MEDIUM,advanced,provisional
+Analyze the tradeoffs involved in query optimization. Scenario reference 45.,MEDIUM,advanced,provisional
+Develop a fault-tolerant architecture for resource scheduling. Scenario reference 46.,MEDIUM,advanced,provisional
+Explain the mathematical foundations of API rate limiting. Scenario reference 47.,MEDIUM,advanced,provisional
+Investigate performance bottlenecks in container orchestration. Scenario reference 48.,MEDIUM,advanced,provisional
+Design a secure system that handles model inference. Scenario reference 49.,MEDIUM,advanced,provisional
+Propose a solution to a challenging problem involving distributed transactions. Scenario reference 50.,MEDIUM,advanced,provisional
+Design a scalable distributed system for real-time analytics. Scenario reference 51.,MEDIUM,advanced,provisional
+Explain the algorithmic complexity of data pipelines. Scenario reference 52.,MEDIUM,advanced,provisional
+Debug a complex Python program involving database indexing. Scenario reference 53.,MEDIUM,advanced,provisional
+Compare architectural approaches to distributed caching. Scenario reference 54.,MEDIUM,advanced,provisional
+Analyze the tradeoffs involved in network congestion. Scenario reference 55.,MEDIUM,advanced,provisional
+Develop a fault-tolerant architecture for concurrent processing. Scenario reference 56.,MEDIUM,advanced,provisional
+Explain the mathematical foundations of neural network training. Scenario reference 57.,MEDIUM,advanced,provisional
+Investigate performance bottlenecks in transformer attention. Scenario reference 58.,MEDIUM,advanced,provisional
+Design a secure system that handles database sharding. Scenario reference 59.,MEDIUM,advanced,provisional
+Propose a solution to a challenging problem involving memory management. Scenario reference 60.,MEDIUM,advanced,provisional
+Design a scalable distributed system for compiler optimization. Scenario reference 61.,MEDIUM,advanced,provisional
+Explain the algorithmic complexity of graph traversal. Scenario reference 62.,MEDIUM,advanced,provisional
+Debug a complex Python program involving dynamic programming. Scenario reference 63.,MEDIUM,advanced,provisional
+Compare architectural approaches to cloud infrastructure. Scenario reference 64.,MEDIUM,advanced,provisional
+Analyze the tradeoffs involved in event streaming. Scenario reference 65.,MEDIUM,advanced,provisional
+Develop a fault-tolerant architecture for data consistency. Scenario reference 66.,MEDIUM,advanced,provisional
+Explain the mathematical foundations of authentication. Scenario reference 67.,MEDIUM,advanced,provisional
+Investigate performance bottlenecks in load balancing. Scenario reference 68.,MEDIUM,advanced,provisional
+Design a secure system that handles parallel computing. Scenario reference 69.,MEDIUM,advanced,provisional
+Propose a solution to a challenging problem involving fault recovery. Scenario reference 70.,MEDIUM,advanced,provisional
+Design a scalable distributed system for query optimization. Scenario reference 71.,MEDIUM,advanced,provisional
+Explain the algorithmic complexity of resource scheduling. Scenario reference 72.,MEDIUM,advanced,provisional
+Debug a complex Python program involving API rate limiting. Scenario reference 73.,MEDIUM,advanced,provisional
+Compare architectural approaches to container orchestration. Scenario reference 74.,MEDIUM,advanced,provisional
+Analyze the tradeoffs involved in model inference. Scenario reference 75.,MEDIUM,advanced,provisional
+Develop a fault-tolerant architecture for distributed transactions. Scenario reference 76.,MEDIUM,advanced,provisional
+Explain the mathematical foundations of real-time analytics. Scenario reference 77.,MEDIUM,advanced,provisional
+Investigate performance bottlenecks in data pipelines. Scenario reference 78.,MEDIUM,advanced,provisional
+Design a secure system that handles database indexing. Scenario reference 79.,MEDIUM,advanced,provisional
+Propose a solution to a challenging problem involving distributed caching. Scenario reference 80.,MEDIUM,advanced,provisional
+Design a scalable distributed system for network congestion. Scenario reference 81.,MEDIUM,advanced,provisional
+Explain the algorithmic complexity of concurrent processing. Scenario reference 82.,MEDIUM,advanced,provisional
+Debug a complex Python program involving neural network training. Scenario reference 83.,MEDIUM,advanced,provisional
+Compare architectural approaches to transformer attention. Scenario reference 84.,MEDIUM,advanced,provisional
+Analyze the tradeoffs involved in database sharding. Scenario reference 85.,MEDIUM,advanced,provisional
+Develop a fault-tolerant architecture for memory management. Scenario reference 86.,MEDIUM,advanced,provisional
+Explain the mathematical foundations of compiler optimization. Scenario reference 87.,MEDIUM,advanced,provisional
+Investigate performance bottlenecks in graph traversal. Scenario reference 88.,MEDIUM,advanced,provisional
+Design a secure system that handles dynamic programming. Scenario reference 89.,MEDIUM,advanced,provisional
+Propose a solution to a challenging problem involving cloud infrastructure. Scenario reference 90.,MEDIUM,advanced,provisional
+Design a scalable distributed system for event streaming. Scenario reference 91.,MEDIUM,advanced,provisional
+Explain the algorithmic complexity of data consistency. Scenario reference 92.,MEDIUM,advanced,provisional
+Debug a complex Python program involving authentication. Scenario reference 93.,MEDIUM,advanced,provisional
+Compare architectural approaches to load balancing. Scenario reference 94.,MEDIUM,advanced,provisional
+Analyze the tradeoffs involved in parallel computing. Scenario reference 95.,MEDIUM,advanced,provisional
+Develop a fault-tolerant architecture for fault recovery. Scenario reference 96.,MEDIUM,advanced,provisional
+Explain the mathematical foundations of query optimization. Scenario reference 97.,MEDIUM,advanced,provisional
+Investigate performance bottlenecks in resource scheduling. Scenario reference 98.,MEDIUM,advanced,provisional
+Design a secure system that handles API rate limiting. Scenario reference 99.,MEDIUM,advanced,provisional
+Propose a solution to a challenging problem involving container orchestration. Scenario reference 100.,MEDIUM,advanced,provisional
+Design a scalable distributed system for model inference. Scenario reference 101.,MEDIUM,advanced,provisional
+Explain the algorithmic complexity of distributed transactions. Scenario reference 102.,MEDIUM,advanced,provisional
+Debug a complex Python program involving real-time analytics. Scenario reference 103.,MEDIUM,advanced,provisional
+Compare architectural approaches to data pipelines. Scenario reference 104.,MEDIUM,advanced,provisional
+Analyze the tradeoffs involved in database indexing. Scenario reference 105.,MEDIUM,advanced,provisional
+Develop a fault-tolerant architecture for distributed caching. Scenario reference 106.,MEDIUM,advanced,provisional
+Explain the mathematical foundations of network congestion. Scenario reference 107.,MEDIUM,advanced,provisional
+Investigate performance bottlenecks in concurrent processing. Scenario reference 108.,MEDIUM,advanced,provisional
+Design a secure system that handles neural network training. Scenario reference 109.,MEDIUM,advanced,provisional
+Propose a solution to a challenging problem involving transformer attention. Scenario reference 110.,MEDIUM,advanced,provisional
+Design a scalable distributed system for database sharding. Scenario reference 111.,MEDIUM,advanced,provisional
+Explain the algorithmic complexity of memory management. Scenario reference 112.,MEDIUM,advanced,provisional
+Debug a complex Python program involving compiler optimization. Scenario reference 113.,MEDIUM,advanced,provisional
+Compare architectural approaches to graph traversal. Scenario reference 114.,MEDIUM,advanced,provisional
+Analyze the tradeoffs involved in dynamic programming. Scenario reference 115.,MEDIUM,advanced,provisional
+Develop a fault-tolerant architecture for cloud infrastructure. Scenario reference 116.,MEDIUM,advanced,provisional
+Explain the mathematical foundations of event streaming. Scenario reference 117.,MEDIUM,advanced,provisional
+Investigate performance bottlenecks in data consistency. Scenario reference 118.,MEDIUM,advanced,provisional
+Design a secure system that handles authentication. Scenario reference 119.,MEDIUM,advanced,provisional
+Propose a solution to a challenging problem involving load balancing. Scenario reference 120.,MEDIUM,advanced,provisional
+Design a scalable distributed system for parallel computing. Scenario reference 121.,MEDIUM,advanced,provisional
+Explain the algorithmic complexity of fault recovery. Scenario reference 122.,MEDIUM,advanced,provisional
+Debug a complex Python program involving query optimization. Scenario reference 123.,MEDIUM,advanced,provisional
+Compare architectural approaches to resource scheduling. Scenario reference 124.,MEDIUM,advanced,provisional
+Analyze the tradeoffs involved in API rate limiting. Scenario reference 125.,MEDIUM,advanced,provisional
+Develop a fault-tolerant architecture for container orchestration. Scenario reference 126.,MEDIUM,advanced,provisional
+Explain the mathematical foundations of model inference. Scenario reference 127.,MEDIUM,advanced,provisional
+Investigate performance bottlenecks in distributed transactions. Scenario reference 128.,MEDIUM,advanced,provisional
+Design a secure system that handles real-time analytics. Scenario reference 129.,MEDIUM,advanced,provisional
+Propose a solution to a challenging problem involving data pipelines. Scenario reference 130.,MEDIUM,advanced,provisional
+Design a scalable distributed system for database indexing. Scenario reference 131.,MEDIUM,advanced,provisional
+Explain the algorithmic complexity of distributed caching. Scenario reference 132.,MEDIUM,advanced,provisional
+Debug a complex Python program involving network congestion. Scenario reference 133.,MEDIUM,advanced,provisional
+Compare architectural approaches to concurrent processing. Scenario reference 134.,MEDIUM,advanced,provisional
+Analyze the tradeoffs involved in neural network training. Scenario reference 135.,MEDIUM,advanced,provisional
+Develop a fault-tolerant architecture for transformer attention. Scenario reference 136.,MEDIUM,advanced,provisional
+Explain the mathematical foundations of database sharding. Scenario reference 137.,MEDIUM,advanced,provisional
+Investigate performance bottlenecks in memory management. Scenario reference 138.,MEDIUM,advanced,provisional
+Design a secure system that handles compiler optimization. Scenario reference 139.,MEDIUM,advanced,provisional
+Propose a solution to a challenging problem involving graph traversal. Scenario reference 140.,MEDIUM,advanced,provisional
+Design a scalable distributed system for dynamic programming. Scenario reference 141.,MEDIUM,advanced,provisional
+Explain the algorithmic complexity of cloud infrastructure. Scenario reference 142.,MEDIUM,advanced,provisional
+Debug a complex Python program involving event streaming. Scenario reference 143.,MEDIUM,advanced,provisional
+Compare architectural approaches to data consistency. Scenario reference 144.,MEDIUM,advanced,provisional
+Analyze the tradeoffs involved in authentication. Scenario reference 145.,MEDIUM,advanced,provisional
+Develop a fault-tolerant architecture for load balancing. Scenario reference 146.,MEDIUM,advanced,provisional
+Explain the mathematical foundations of parallel computing. Scenario reference 147.,MEDIUM,advanced,provisional
+Investigate performance bottlenecks in fault recovery. Scenario reference 148.,MEDIUM,advanced,provisional
+Design a secure system that handles query optimization. Scenario reference 149.,MEDIUM,advanced,provisional
+Propose a solution to a challenging problem involving resource scheduling. Scenario reference 150.,MEDIUM,advanced,provisional
+Design a scalable distributed system for API rate limiting. Scenario reference 151.,MEDIUM,advanced,provisional
+Explain the algorithmic complexity of container orchestration. Scenario reference 152.,MEDIUM,advanced,provisional
+Debug a complex Python program involving model inference. Scenario reference 153.,MEDIUM,advanced,provisional
+Compare architectural approaches to distributed transactions. Scenario reference 154.,MEDIUM,advanced,provisional
+Analyze the tradeoffs involved in real-time analytics. Scenario reference 155.,MEDIUM,advanced,provisional
+Develop a fault-tolerant architecture for data pipelines. Scenario reference 156.,MEDIUM,advanced,provisional
+Explain the mathematical foundations of database indexing. Scenario reference 157.,MEDIUM,advanced,provisional
+Investigate performance bottlenecks in distributed caching. Scenario reference 158.,MEDIUM,advanced,provisional
+Design a secure system that handles network congestion. Scenario reference 159.,MEDIUM,advanced,provisional
+Propose a solution to a challenging problem involving concurrent processing. Scenario reference 160.,MEDIUM,advanced,provisional
+Design a scalable distributed system for neural network training. Scenario reference 161.,MEDIUM,advanced,provisional
+Explain the algorithmic complexity of transformer attention. Scenario reference 162.,MEDIUM,advanced,provisional
+Debug a complex Python program involving database sharding. Scenario reference 163.,MEDIUM,advanced,provisional
+Compare architectural approaches to memory management. Scenario reference 164.,MEDIUM,advanced,provisional
+Analyze the tradeoffs involved in compiler optimization. Scenario reference 165.,MEDIUM,advanced,provisional
+Develop a fault-tolerant architecture for graph traversal. Scenario reference 166.,MEDIUM,advanced,provisional
+Explain the mathematical foundations of dynamic programming. Scenario reference 167.,MEDIUM,advanced,provisional
+Investigate performance bottlenecks in cloud infrastructure. Scenario reference 168.,MEDIUM,advanced,provisional
+Design a secure system that handles event streaming. Scenario reference 169.,MEDIUM,advanced,provisional
+Propose a solution to a challenging problem involving data consistency. Scenario reference 170.,MEDIUM,advanced,provisional
+Design a scalable distributed system for authentication. Scenario reference 171.,MEDIUM,advanced,provisional
+Explain the algorithmic complexity of load balancing. Scenario reference 172.,MEDIUM,advanced,provisional
+Debug a complex Python program involving parallel computing. Scenario reference 173.,MEDIUM,advanced,provisional
+Compare architectural approaches to fault recovery. Scenario reference 174.,MEDIUM,advanced,provisional
+Analyze the tradeoffs involved in query optimization. Scenario reference 175.,MEDIUM,advanced,provisional
+Develop a fault-tolerant architecture for resource scheduling. Scenario reference 176.,MEDIUM,advanced,provisional
+Explain the mathematical foundations of API rate limiting. Scenario reference 177.,MEDIUM,advanced,provisional
+Investigate performance bottlenecks in container orchestration. Scenario reference 178.,MEDIUM,advanced,provisional
+Design a secure system that handles model inference. Scenario reference 179.,MEDIUM,advanced,provisional
+Propose a solution to a challenging problem involving distributed transactions. Scenario reference 180.,MEDIUM,advanced,provisional
+Design a scalable distributed system for real-time analytics. Scenario reference 181.,MEDIUM,advanced,provisional
+Explain the algorithmic complexity of data pipelines. Scenario reference 182.,MEDIUM,advanced,provisional
+Debug a complex Python program involving database indexing. Scenario reference 183.,MEDIUM,advanced,provisional
+Compare architectural approaches to distributed caching. Scenario reference 184.,MEDIUM,advanced,provisional
+Analyze the tradeoffs involved in network congestion. Scenario reference 185.,MEDIUM,advanced,provisional
+Develop a fault-tolerant architecture for concurrent processing. Scenario reference 186.,MEDIUM,advanced,provisional
+Explain the mathematical foundations of neural network training. Scenario reference 187.,MEDIUM,advanced,provisional
+Investigate performance bottlenecks in transformer attention. Scenario reference 188.,MEDIUM,advanced,provisional
+Design a secure system that handles database sharding. Scenario reference 189.,MEDIUM,advanced,provisional
+Propose a solution to a challenging problem involving memory management. Scenario reference 190.,MEDIUM,advanced,provisional
+Design a scalable distributed system for compiler optimization. Scenario reference 191.,MEDIUM,advanced,provisional
+Explain the algorithmic complexity of graph traversal. Scenario reference 192.,MEDIUM,advanced,provisional
+Debug a complex Python program involving dynamic programming. Scenario reference 193.,MEDIUM,advanced,provisional
+Compare architectural approaches to cloud infrastructure. Scenario reference 194.,MEDIUM,advanced,provisional
+Analyze the tradeoffs involved in event streaming. Scenario reference 195.,MEDIUM,advanced,provisional
+Develop a fault-tolerant architecture for data consistency. Scenario reference 196.,MEDIUM,advanced,provisional
+Explain the mathematical foundations of authentication. Scenario reference 197.,MEDIUM,advanced,provisional
+Investigate performance bottlenecks in load balancing. Scenario reference 198.,MEDIUM,advanced,provisional
+Design a secure system that handles parallel computing. Scenario reference 199.,MEDIUM,advanced,provisional
+Propose a solution to a challenging problem involving fault recovery. Scenario reference 200.,MEDIUM,advanced,provisional
+Design a scalable distributed system for query optimization. Scenario reference 201.,MEDIUM,advanced,provisional
+Explain the algorithmic complexity of resource scheduling. Scenario reference 202.,MEDIUM,advanced,provisional
+Debug a complex Python program involving API rate limiting. Scenario reference 203.,MEDIUM,advanced,provisional
+Compare architectural approaches to container orchestration. Scenario reference 204.,MEDIUM,advanced,provisional
+Analyze the tradeoffs involved in model inference. Scenario reference 205.,MEDIUM,advanced,provisional
+Develop a fault-tolerant architecture for distributed transactions. Scenario reference 206.,MEDIUM,advanced,provisional
+Explain the mathematical foundations of real-time analytics. Scenario reference 207.,MEDIUM,advanced,provisional
+Investigate performance bottlenecks in data pipelines. Scenario reference 208.,MEDIUM,advanced,provisional
+Design a secure system that handles database indexing. Scenario reference 209.,MEDIUM,advanced,provisional
+Propose a solution to a challenging problem involving distributed caching. Scenario reference 210.,MEDIUM,advanced,provisional
+Design a scalable distributed system for network congestion. Scenario reference 211.,MEDIUM,advanced,provisional
+Explain the algorithmic complexity of concurrent processing. Scenario reference 212.,MEDIUM,advanced,provisional
+Debug a complex Python program involving neural network training. Scenario reference 213.,MEDIUM,advanced,provisional
+Compare architectural approaches to transformer attention. Scenario reference 214.,MEDIUM,advanced,provisional
+Analyze the tradeoffs involved in database sharding. Scenario reference 215.,MEDIUM,advanced,provisional
+Develop a fault-tolerant architecture for memory management. Scenario reference 216.,MEDIUM,advanced,provisional
+Explain the mathematical foundations of compiler optimization. Scenario reference 217.,MEDIUM,advanced,provisional
+Investigate performance bottlenecks in graph traversal. Scenario reference 218.,MEDIUM,advanced,provisional
+Design a secure system that handles dynamic programming. Scenario reference 219.,MEDIUM,advanced,provisional
+Propose a solution to a challenging problem involving cloud infrastructure. Scenario reference 220.,MEDIUM,advanced,provisional
+Design a scalable distributed system for event streaming. Scenario reference 221.,MEDIUM,advanced,provisional
+Explain the algorithmic complexity of data consistency. Scenario reference 222.,MEDIUM,advanced,provisional
+Debug a complex Python program involving authentication. Scenario reference 223.,MEDIUM,advanced,provisional
+Compare architectural approaches to load balancing. Scenario reference 224.,MEDIUM,advanced,provisional
+Analyze the tradeoffs involved in parallel computing. Scenario reference 225.,MEDIUM,advanced,provisional
+Develop a fault-tolerant architecture for fault recovery. Scenario reference 226.,MEDIUM,advanced,provisional
+Explain the mathematical foundations of query optimization. Scenario reference 227.,MEDIUM,advanced,provisional
+Investigate performance bottlenecks in resource scheduling. Scenario reference 228.,MEDIUM,advanced,provisional
+Design a secure system that handles API rate limiting. Scenario reference 229.,MEDIUM,advanced,provisional
+Propose a solution to a challenging problem involving container orchestration. Scenario reference 230.,MEDIUM,advanced,provisional
+Design a scalable distributed system for model inference. Scenario reference 231.,MEDIUM,advanced,provisional
+Explain the algorithmic complexity of distributed transactions. Scenario reference 232.,MEDIUM,advanced,provisional
+Debug a complex Python program involving real-time analytics. Scenario reference 233.,MEDIUM,advanced,provisional
+Compare architectural approaches to data pipelines. Scenario reference 234.,MEDIUM,advanced,provisional
+Analyze the tradeoffs involved in database indexing. Scenario reference 235.,MEDIUM,advanced,provisional
+Develop a fault-tolerant architecture for distributed caching. Scenario reference 236.,MEDIUM,advanced,provisional
+Explain the mathematical foundations of network congestion. Scenario reference 237.,MEDIUM,advanced,provisional
+Investigate performance bottlenecks in concurrent processing. Scenario reference 238.,MEDIUM,advanced,provisional
+Design a secure system that handles neural network training. Scenario reference 239.,MEDIUM,advanced,provisional
+Propose a solution to a challenging problem involving transformer attention. Scenario reference 240.,MEDIUM,advanced,provisional
+Design a scalable distributed system for database sharding. Scenario reference 241.,MEDIUM,advanced,provisional
+Explain the algorithmic complexity of memory management. Scenario reference 242.,MEDIUM,advanced,provisional
+Debug a complex Python program involving compiler optimization. Scenario reference 243.,MEDIUM,advanced,provisional
+Compare architectural approaches to graph traversal. Scenario reference 244.,MEDIUM,advanced,provisional
+Analyze the tradeoffs involved in dynamic programming. Scenario reference 245.,MEDIUM,advanced,provisional
+Develop a fault-tolerant architecture for cloud infrastructure. Scenario reference 246.,MEDIUM,advanced,provisional
+Explain the mathematical foundations of event streaming. Scenario reference 247.,MEDIUM,advanced,provisional
+Investigate performance bottlenecks in data consistency. Scenario reference 248.,MEDIUM,advanced,provisional
+Design a secure system that handles authentication. Scenario reference 249.,MEDIUM,advanced,provisional
+Propose a solution to a challenging problem involving load balancing. Scenario reference 250.,MEDIUM,advanced,provisional

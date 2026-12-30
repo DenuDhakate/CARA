@@ -1,0 +1,6 @@
+Method,Routing Agreement (%),Answer Sufficiency (%),Small Usage (%),Medium Usage (%)
+Always Small,34.0,34.0,100.0,0.0
+Always Medium,66.0,47.0,0.0,100.0
+Random Routing (Expected),50.0,40.5,50.0,50.0
+CARA,69.0,45.0,13.0,87.0
+Oracle (Theoretical),100.0,50.0,34.0,66.0

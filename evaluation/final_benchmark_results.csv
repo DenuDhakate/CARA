@@ -1,0 +1,101 @@
+query,category,expected_route,predicted_route,routing_correct,small_sufficient,medium_sufficient,either_model_sufficient,selected_model_sufficient,confidence,local_reliability,evidence_strength,familiarity,shift_penalty,routing_time,history_overlap
+What is the capital of Japan?,factual,SMALL,MEDIUM,False,1,1,True,1,0.358,1.0,0.206,0.21,0.475,0.10766570000032516,False
+Which organ pumps blood around the body?,factual,MEDIUM,MEDIUM,True,0,1,True,1,0.429,1.0,0.24,0.247,0.384,0.022611700000197743,False
+What is photosynthesis?,factual,SMALL,SMALL,True,1,1,True,1,0.761,1.0,0.402,0.421,0.0,0.02872109999998429,False
+Who wrote Pride and Prejudice?,factual,SMALL,MEDIUM,False,1,1,True,1,0.294,1.0,0.17,0.176,0.56,0.028500099999746453,False
+What is the chemical symbol for sodium?,factual,SMALL,MEDIUM,False,1,1,True,1,0.589,1.0,0.316,0.325,0.189,0.026089800000136165,False
+Why does the sky appear blue?,factual,MEDIUM,MEDIUM,True,0,1,True,1,0.389,1.0,0.225,0.226,0.436,0.02835189999996146,False
+What causes ocean tides?,factual,MEDIUM,MEDIUM,True,0,0,False,0,0.459,1.0,0.254,0.262,0.346,0.030796300000019983,False
+How do vaccines train the immune system?,factual,SMALL,MEDIUM,False,1,1,True,1,0.437,0.687,0.313,0.325,0.188,0.02940070000022388,False
+Distinguish weather from climate.,factual,SMALL,MEDIUM,False,1,1,True,1,0.35,0.691,0.261,0.269,0.326,0.027151400000093417,False
+Why do seasons occur on Earth?,factual,MEDIUM,MEDIUM,True,0,0,False,0,0.502,1.0,0.261,0.285,0.288,0.02572909999980766,False
+Explain how a transistor acts as a switch.,factual,MEDIUM,SMALL,False,0,0,False,0,0.843,1.0,0.607,0.622,0.0,0.02881119999983639,False
+Why does ice float on liquid water?,factual,MEDIUM,MEDIUM,True,0,1,True,1,0.452,0.696,0.318,0.332,0.171,0.026474700000107987,False
+What distinguishes RNA from DNA?,factual,MEDIUM,MEDIUM,True,0,0,False,0,0.421,0.651,0.317,0.326,0.185,0.02668889999995372,False
+Explain why antibiotics do not treat viral infections.,factual,MEDIUM,MEDIUM,True,0,0,False,0,0.33,1.0,0.19,0.195,0.513,0.02956510000012713,False
+How does a heat pump transfer heat against a temperature gradient?,factual,MEDIUM,MEDIUM,True,0,0,False,0,0.599,1.0,0.321,0.329,0.178,0.02547820000017964,False
+Explain the role of the central bank in controlling inflation and one limitation.,factual,MEDIUM,MEDIUM,True,0,0,False,0,0.567,0.666,0.42,0.42,0.0,0.02832429999989472,False
+Why do satellites in low Earth orbit gradually lose altitude?,factual,MEDIUM,MEDIUM,True,0,0,False,0,0.397,1.0,0.215,0.232,0.421,0.025743200000306388,False
+Explain how genetic drift differs from natural selection in small populations.,factual,MEDIUM,MEDIUM,True,0,0,False,0,0.625,1.0,0.339,0.34,0.151,0.025307800000064162,False
+How do gravitational lensing observations provide evidence for dark matter?,factual,MEDIUM,MEDIUM,True,0,0,False,0,0.47,1.0,0.264,0.266,0.334,0.028165199999875767,False
+Explain why ocean acidification affects shell-forming organisms.,factual,MEDIUM,SMALL,False,0,1,True,0,0.763,1.0,0.407,0.414,0.0,0.02487799999971685,False
+17 + 28,arithmetic,MEDIUM,SMALL,False,0,1,True,0,0.123,0.332,0.18,0.181,0.547,0.02877889999990657,False
+84 / 7,arithmetic,SMALL,SMALL,True,1,1,True,1,0.356,1.0,0.206,0.209,0.478,0.025216900000032183,False
+What is 15 percent of 240?,arithmetic,SMALL,MEDIUM,False,1,1,True,1,0.315,0.668,0.25,0.251,0.372,0.025483100000201375,False
+Convert 3.5 kilometers to meters.,arithmetic,SMALL,SMALL,True,1,1,True,1,0.288,0.605,0.228,0.253,0.367,0.02539470000010624,False
+Find the area of a rectangle measuring 8 cm by 13 cm.,arithmetic,SMALL,MEDIUM,False,1,1,True,1,0.209,0.344,0.263,0.269,0.329,0.02846510000017588,False
+"Calculate the mean of 4, 7, 9 and 12.",arithmetic,SMALL,MEDIUM,False,1,1,True,1,0.474,0.679,0.324,0.353,0.118,0.0268700000001445,False
+Solve 3x + 7 = 22.,arithmetic,SMALL,MEDIUM,False,1,1,True,1,0.206,0.307,0.273,0.281,0.298,0.025417400000151247,False
+Convert 0.375 to a fraction in simplest form.,arithmetic,MEDIUM,MEDIUM,True,0,1,True,1,0.037,0.0,0.19,0.196,0.51,0.028764400000000023,False
+A train travels 180 km in 2.5 hours. Find its average speed.,arithmetic,SMALL,MEDIUM,False,1,1,True,1,0.087,0.0,0.291,0.301,0.249,0.04684880000013436,False
+Find the compound interest on 1000 at 5 percent annually for two years.,arithmetic,MEDIUM,MEDIUM,True,0,0,False,0,0.068,0.0,0.259,0.264,0.339,0.0666390000001229,False
+Solve x squared minus 5x plus 6 equals zero.,arithmetic,MEDIUM,MEDIUM,True,0,0,False,0,0.037,0.0,0.192,0.195,0.511,0.030244699999911973,False
+Find the probability of exactly two heads in three fair coin tosses.,arithmetic,MEDIUM,MEDIUM,True,0,0,False,0,0.248,0.653,0.203,0.21,0.475,0.03363699999999881,False
+"Find the determinant of the matrix [[3,2],[5,4]].",arithmetic,SMALL,MEDIUM,False,1,1,True,1,0.207,0.342,0.263,0.267,0.332,0.038364199999705306,False
+Differentiate x squared times sin(x).,arithmetic,MEDIUM,MEDIUM,True,0,0,False,0,0.343,1.0,0.2,0.202,0.496,0.026603899999827263,False
+Evaluate the integral of 2x from 1 to 4.,arithmetic,MEDIUM,MEDIUM,True,0,1,True,1,0.452,1.0,0.248,0.259,0.353,0.02552060000016354,False
+"Find the population variance of 2, 4, 6, 8.",arithmetic,MEDIUM,MEDIUM,True,0,0,False,0,0.149,0.337,0.205,0.21,0.474,0.0277710999998817,False
+A test has sensitivity 90 percent and specificity 95 percent. Prevalence is 2 percent. Find the probability of disease given a positive test.,arithmetic,MEDIUM,MEDIUM,True,0,0,False,0,0.522,1.0,0.29,0.292,0.271,0.0278174999998555,False
+"Find the eigenvalues of [[4,1],[2,3]].",arithmetic,MEDIUM,MEDIUM,True,0,0,False,0,0.197,0.339,0.255,0.258,0.355,0.0285822000000735,False
+Find the maximum area of a rectangle with perimeter 40 using calculus.,arithmetic,MEDIUM,MEDIUM,True,0,0,False,0,0.071,0.0,0.262,0.273,0.318,0.02662719999989349,False
+"Solve the recurrence T(n)=2T(n/2)+n for powers of two, with T(1)=1.",arithmetic,MEDIUM,MEDIUM,True,0,0,False,0,0.721,1.0,0.382,0.383,0.042,0.017434299999877112,False
+All roses are flowers. Some flowers fade quickly. Must some roses fade quickly?,reasoning,MEDIUM,MEDIUM,True,0,0,False,0,0.288,0.662,0.227,0.236,0.41,0.0074424000004000845,False
+"What comes next: 2, 4, 8, 16?",reasoning,SMALL,MEDIUM,False,1,1,True,1,0.705,1.0,0.362,0.379,0.053,0.006555100000241509,False
+"If today is Tuesday, what day is it in ten days?",reasoning,MEDIUM,MEDIUM,True,0,0,False,0,0.458,1.0,0.257,0.261,0.348,0.008283599999685975,False
+"Maya is older than Ravi, and Ravi is older than Lee. Who is youngest?",reasoning,MEDIUM,MEDIUM,True,0,1,True,1,0.336,1.0,0.196,0.198,0.504,0.033319399999982124,False
+A box contains only red and blue balls. How many must you draw to guarantee two of the same color?,reasoning,SMALL,MEDIUM,False,1,0,True,0,0.251,0.319,0.304,0.321,0.198,0.02608539999982895,False
+"If A implies B and B is false, what can you conclude about A?",reasoning,MEDIUM,SMALL,False,0,0,False,0,0.791,1.0,0.478,0.504,0.0,0.027939000000060332,False
+Three people shake hands once with each other. How many handshakes occur?,reasoning,SMALL,MEDIUM,False,1,0,True,0,0.582,0.675,0.443,0.452,0.0,0.027754600000207574,False
+A farmer has 17 sheep and all but 9 leave. How many remain?,reasoning,MEDIUM,MEDIUM,True,0,0,False,0,0.082,0.0,0.284,0.289,0.278,0.029095800000050076,False
+"A meeting must occur after Monday and before Thursday, but not Wednesday. When is it?",reasoning,MEDIUM,MEDIUM,True,0,0,False,0,0.697,1.0,0.349,0.377,0.057,0.026478099999621918,False
+"Find the missing number: 1, 4, 9, 16, 25, ?",reasoning,SMALL,MEDIUM,False,1,1,True,1,0.318,0.655,0.252,0.258,0.356,0.01730840000027456,False
+"Two fair dice are rolled. Given their sum is 8, what is the probability one die is 3?",reasoning,MEDIUM,MEDIUM,True,0,0,False,0,0.14,0.31,0.204,0.21,0.476,0.009091600000374456,False
+A task takes A 6 hours and B 3 hours. How long together at constant rates?,reasoning,MEDIUM,MEDIUM,True,0,0,False,0,0.158,0.0,0.396,0.406,0.0,0.030308299999887822,False
+Explain why correlation between ice cream sales and drowning does not establish causation.,reasoning,MEDIUM,MEDIUM,True,0,1,True,1,0.518,1.0,0.281,0.291,0.274,0.02614819999962492,False
+"A says B is lying; B says both are lying. Assuming each always lies or always tells truth, determine their types.",reasoning,MEDIUM,MEDIUM,True,0,0,False,0,0.435,0.639,0.323,0.339,0.152,0.027257100000042556,False
+"Schedule tasks A, B, C, D where A precedes C, B precedes C and D follows C. List all valid orders.",reasoning,MEDIUM,MEDIUM,True,0,0,False,0,0.579,0.646,0.479,0.496,0.0,0.0281144000000495,False
+A bag contains 3 red and 2 blue balls. Find the probability of drawing two red without replacement.,reasoning,MEDIUM,MEDIUM,True,0,0,False,0,0.144,0.296,0.212,0.22,0.449,0.027051500000197848,False
+Explain how selection bias could invalidate a survey of student satisfaction conducted only among volunteers.,reasoning,SMALL,MEDIUM,False,1,1,True,1,0.534,0.669,0.384,0.385,0.037,0.028223499999967316,False
+"You have 8 identical-looking coins, one heavier. Explain how to identify it in two balance-scale weighings.",reasoning,MEDIUM,MEDIUM,True,0,0,False,0,0.517,1.0,0.285,0.289,0.277,0.027989700000034645,False
+"Given a directed graph with edges A to B, B to C, C to A and C to D, identify strongly connected components and justify.",reasoning,MEDIUM,MEDIUM,True,0,0,False,0,0.165,0.0,0.412,0.415,0.0,0.02622830000018439,False
+A company observes higher productivity among remote workers. Propose a study to distinguish causal effects from self-selection.,reasoning,SMALL,MEDIUM,False,1,1,True,1,0.135,0.0,0.366,0.369,0.077,0.02870519999987664,False
+Write Python code to print Hello World.,coding,SMALL,SMALL,True,1,1,True,1,0.77,1.0,0.426,0.428,0.0,0.02766040000005887,False
+Write a Python function that returns the square of a number.,coding,SMALL,SMALL,True,1,1,True,1,0.782,1.0,0.455,0.457,0.0,0.02855020000015429,False
+Write a SQL query selecting all rows from a table named students.,coding,SMALL,SMALL,True,1,1,True,1,0.802,1.0,0.505,0.523,0.0,0.027521099999830767,False
+Reverse a string in Python.,coding,SMALL,SMALL,True,1,1,True,1,0.799,1.0,0.499,0.499,0.0,0.026474400000097376,False
+Write a C program that adds two integers.,coding,SMALL,MEDIUM,False,1,1,True,1,0.708,1.0,0.374,0.378,0.056,0.027010600000267004,False
+Write Python code to count vowels in a string.,coding,SMALL,SMALL,True,1,1,True,1,0.768,1.0,0.42,0.421,0.0,0.02742309999985082,False
+Write a function to test whether an integer is prime.,coding,SMALL,MEDIUM,False,1,0,True,0,0.488,1.0,0.274,0.275,0.312,0.026076999999986583,False
+Remove duplicates from a Python list while preserving order.,coding,MEDIUM,MEDIUM,True,0,0,False,0,0.756,1.0,0.397,0.399,0.003,0.02942110000003595,False
+"Write SQL to count employees per department in employees(department, id).",coding,SMALL,MEDIUM,False,1,1,True,1,0.373,0.359,0.394,0.412,0.0,0.029595599999993283,False
+Implement binary search in Python and state its complexity.,coding,MEDIUM,MEDIUM,True,0,0,False,0,0.656,0.653,0.662,0.681,0.0,0.0286311999998361,False
+Write Python code to check balanced parentheses including brackets and braces.,coding,MEDIUM,MEDIUM,True,0,0,False,0,0.185,0.0,0.463,0.463,0.0,0.02586810000002515,False
+Implement merge sort in Python.,coding,MEDIUM,MEDIUM,True,0,0,False,0,0.657,0.642,0.678,0.707,0.0,0.026695900000049733,False
+Write SQL to find customers with no orders using customers(id) and orders(customer_id).,coding,MEDIUM,MEDIUM,True,0,1,True,1,0.449,0.621,0.329,0.356,0.11,0.029256199999963428,False
+Implement breadth-first search for an adjacency-list graph in Python.,coding,MEDIUM,SMALL,False,0,0,False,0,0.83,1.0,0.575,0.578,0.0,0.026672700000290206,False
+Write a Python function to find the longest substring without repeated characters.,coding,MEDIUM,MEDIUM,True,0,1,True,1,0.569,0.667,0.423,0.423,0.0,0.027473699999973178,False
+"Explain and fix the mutable default argument bug in def add(x, items=[]): items.append(x); return items.",coding,MEDIUM,MEDIUM,True,0,0,False,0,0.627,1.0,0.34,0.341,0.149,0.029915799999798764,False
+Implement an LRU cache with O(1) get and put using Python standard library.,coding,MEDIUM,MEDIUM,True,0,0,False,0,0.155,0.0,0.392,0.394,0.014,0.026553700000022218,False
+Write a thread-safe bounded queue in Python using a condition variable.,coding,MEDIUM,MEDIUM,True,0,0,False,0,0.19,0.0,0.476,0.497,0.0,0.027485900000101537,False
+Write SQL using a window function to return the second-highest distinct salary per department.,coding,MEDIUM,MEDIUM,True,0,0,False,0,0.292,0.353,0.329,0.34,0.149,0.02677510000012262,False
+"Implement Dijkstra's algorithm in Python for nonnegative weighted graphs, handling unreachable nodes.",coding,MEDIUM,MEDIUM,True,0,1,True,1,0.437,0.339,0.584,0.593,0.0,0.02761980000013864,False
+Write a two-line poem about rain.,creative,SMALL,MEDIUM,False,1,1,True,1,0.574,1.0,0.31,0.317,0.207,0.03401410000014948,False
+Suggest three names for a fictional bakery.,creative,SMALL,MEDIUM,False,1,1,True,1,0.198,0.307,0.263,0.273,0.317,0.03604799999993702,False
+Write a friendly birthday wish for a classmate.,creative,MEDIUM,MEDIUM,True,0,1,True,1,0.526,1.0,0.291,0.294,0.266,0.028254800000013347,False
+Create a slogan for a reusable water bottle.,creative,SMALL,MEDIUM,False,1,1,True,1,0.062,0.0,0.249,0.25,0.374,0.02951919999986785,False
+Describe a sunset in one sentence without using the word beautiful.,creative,SMALL,MEDIUM,False,1,1,True,1,0.63,1.0,0.333,0.344,0.141,0.025178399999731482,False
+Write a four-line rhyme about a curious cat.,creative,MEDIUM,MEDIUM,True,0,0,False,0,0.56,1.0,0.306,0.31,0.225,0.02659090000042852,False
+Write a polite email declining a meeting invitation.,creative,SMALL,MEDIUM,False,1,1,True,1,0.156,0.341,0.212,0.215,0.462,0.026348800000050687,False
+Invent a short dialogue between a robot and a gardener.,creative,SMALL,MEDIUM,False,1,1,True,1,0.523,0.666,0.378,0.379,0.052,0.026049000000057276,False
+Write a product description for a solar-powered lantern in under 60 words.,creative,MEDIUM,MEDIUM,True,0,1,True,1,0.413,0.645,0.311,0.323,0.193,0.027078699999947276,False
+Create a short story opening set in an abandoned railway station.,creative,MEDIUM,MEDIUM,True,0,1,True,1,0.454,1.0,0.254,0.259,0.353,0.02675309999995079,False
+Write a 70-word story ending with the sentence: The door was never locked.,creative,MEDIUM,MEDIUM,True,0,0,False,0,0.735,1.0,0.389,0.389,0.028,0.029630900000029214,False
+Write a persuasive paragraph encouraging students to use public transport without making up statistics.,creative,MEDIUM,MEDIUM,True,0,1,True,1,0.707,1.0,0.375,0.377,0.057,0.028334999999970023,False
+Describe a busy market using sound and smell but no visual details.,creative,MEDIUM,MEDIUM,True,0,0,False,0,0.422,0.679,0.302,0.319,0.202,0.023082700000031764,False
+Write a short mystery with a clue introduced in the first sentence and explained at the end.,creative,MEDIUM,MEDIUM,True,0,0,False,0,0.735,1.0,0.387,0.389,0.026,0.008500200000071345,False
+Write a dialogue where two characters disagree respectfully about a difficult decision.,creative,MEDIUM,MEDIUM,True,0,0,False,0,0.269,0.327,0.326,0.329,0.177,0.009906899999805319,False
+"Create a six-line poem whose lines begin with the letters S, T, A, R, T, S respectively.",creative,MEDIUM,MEDIUM,True,0,0,False,0,0.609,1.0,0.324,0.334,0.166,0.007663299999876472,False
+Write a brief scene in which an unreliable narrator contradicts their own account twice.,creative,MEDIUM,MEDIUM,True,0,0,False,0,0.608,1.0,0.33,0.332,0.17,0.006927099999757047,False
+"Write a short science-fiction story with a clear conflict, resolution and no more than 120 words.",creative,MEDIUM,MEDIUM,True,0,0,False,0,0.656,1.0,0.353,0.354,0.115,0.016903700000057142,False
+"Write two contrasting advertisements for the same fictional bicycle, one aimed at commuters and one at adventure riders.",creative,MEDIUM,MEDIUM,True,0,0,False,0,0.42,1.0,0.238,0.242,0.396,0.028122000000166736,False
+"Write a short story about forgiveness without using the words forgive, sorry or apology.",creative,MEDIUM,MEDIUM,True,0,0,False,0,0.469,1.0,0.264,0.266,0.335,0.02620359999991706,False

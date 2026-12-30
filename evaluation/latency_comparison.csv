@@ -1,0 +1,4 @@
+Method,Average Latency (s),Median Latency (s),P95 Latency (s),Total Time (s)
+Always Small,22.235,28.737,33.124,2223.494
+Always Medium,6.938,8.242,10.026,693.839
+CARA (Estimated),8.433,8.359,20.295,843.347
